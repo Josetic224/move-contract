@@ -4,10 +4,10 @@ compiled_package_info:
   address_alias_instantiation:
     my_addr: 256ebf0982164cc420fd3f560ca5bd269e81fe746680e0e9c875c59ad6cbfbe3
     std: "0000000000000000000000000000000000000000000000000000000000000001"
-  source_digest: 3C1BD9806DB955254D804D006D5DCD582868C76492515DF52E84B095A40F15FA
+  source_digest: 6C7C58D2DBB776E82B39A5B174564EA933FFB68CEF2C5FA7F7C3C95015E64822
   build_flags:
-    dev_mode: false
-    test_mode: false
+    dev_mode: true
+    test_mode: true
     override_std: ~
     generate_docs: false
     generate_abis: false

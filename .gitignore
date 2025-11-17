@@ -1,0 +1,12 @@
+# Move build artifacts
+build/
+.aptos/
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+*.iml
+target/
+.env
+.vscode/settings.json
